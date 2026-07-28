@@ -1,35 +1,11 @@
-# AI-ядро видеоредактора — зависимости
-# Установка: pip install -r requirements.txt
-
-# Веб-фреймворк
-fastapi==0.111.0
-uvicorn[standard]==0.30.1
-python-multipart==0.0.9
-
-# Очереди задач
-celery==5.3.6
-redis==5.0.7
-
-# Распознавание речи (бесплатно, локально)
-faster-whisper==1.0.3
-
-# Компьютерное зрение (бесплатно, локально)
-transformers==4.41.2
-torch==2.3.1
-pillow==10.3.0
-opencv-python==4.10.0
-
-# Видеообработка
-ffmpeg-python==0.2.0
-
-# Аудиоанализ (бесплатно)
-librosa==0.10.2
-soundfile==0.12.1
-
-# Google Gemini (бесплатный тир)
-google-generativeai==0.7.2
-
-# Утилиты
-python-dotenv==1.0.1
-pydantic==2.7.4
-aiofiles==23.2.1
+flask
+flask-cors
+torch
+torchvision
+transformers
+pillow
+faster-whisper
+librosa
+opencv-python
+mediapipe
+numpy
